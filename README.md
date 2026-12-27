@@ -61,7 +61,3 @@ pip install numpy pandas matplotlib plotly jupyter ipython nbformat
 Open the repository in VS Code or Jupyter Notebook and run the `.ipynb` files.
 
 Some notebooks may require an active internet connection to retrieve external datasets.
-
----
-
-**Learning through visualization, one plot at a time.** 🚀
